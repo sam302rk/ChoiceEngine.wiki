@@ -20,7 +20,7 @@
     }
   }
   ```
-  **Note** This is only pseudo code. Please don't copy&paste.<br>For a list with events, visit [this wiki page](https://github.com/GamingCrafthd/ChoiceEngine/wiki/How-to-Install/events).
+  **Note** This is only pseudo code. Please don't copy&paste.<br>For a list with events, visit [this wiki page](https://github.com/GamingCrafthd/ChoiceEngine/wiki/Events).
 - Start engine
   ```cpp
   int main() {
