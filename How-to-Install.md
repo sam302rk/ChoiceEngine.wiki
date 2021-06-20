@@ -20,6 +20,8 @@
     }
   }
   ```
+Every function on [the events](https://github.com/GamingCrafthd/ChoiceEngine/wiki/Events) wiki page and on [the file management](https://github.com/GamingCrafthd/ChoiceEngine/wiki/File-Management) wiki page needs to be implemented or else the engine won't work properly.
+
   **Note** This is only pseudo code. Please don't copy&paste.<br>For a list with events, visit [this wiki page](https://github.com/GamingCrafthd/ChoiceEngine/wiki/Events).
 - Start engine
   ```cpp
