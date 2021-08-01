@@ -6,5 +6,5 @@
 
 ### [Events](https://github.com/GamingCrafthd/ChoiceEngine/wiki/Events)
 
-### [File Management](https://github.com/GamingCrafthd/ChoiceEngine/wiki/File-Management)
+### [Wrapper](https://github.com/GamingCrafthd/ChoiceEngine/wiki/Wrapper-methods)
 
